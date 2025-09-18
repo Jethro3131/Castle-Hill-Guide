@@ -1,0 +1,42 @@
+h2 {
+    color: #a3c468;
+    text-align: center;
+    font-size: 80px;
+}
+
+.topbar{
+    text-align: center;
+    padding-right: 790px;
+    padding-left: 10px;
+    padding-bottom: 45px;
+    padding-top: 45px;
+    font-size: 30px;
+    color: #ede8d0;
+    background-color: #a3c468;
+    width: 50%;
+  
+
+    
+}
+
+html {
+    background-color: #ede8d0;
+}
+
+p {
+    text-align: center;
+    margin-left: 150px;
+    margin-right: 150px;
+    font-size: 30px;
+    background-color: white;
+    border: 2px solid black;
+    padding: 100px 40px;
+}
+
+span {
+    padding: 0px;
+}
+
+strong {
+    text-decoration: underline
+}
